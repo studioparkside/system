@@ -84,7 +84,7 @@ h1 .h1-sub{display:block;font-weight:400;color:rgba(255,255,255,.45)}
 .toc-num{font-weight:600;font-variant-numeric:tabular-nums;color:var(--paper);min-width:22px}
 
 /* --- Brief with contents. The contents list moves out of the hero into
-       section 01, in a right column beside the brief. The hero then holds
+       section 1, in a right column beside the brief. The hero then holds
        the title alone, and the title runs the full width of the card so
        the client, project, and page type each keep to one line. --- */
 .hero-main:only-child h1{max-width:none}
@@ -615,7 +615,7 @@ details.block summary:hover .tog{color:var(--ink)}
      <div class="deck-stage">
        <nav class="deck-index"> built by the script </nav>
        <div class="deck-frame">
-         <article class="deck-chapter" id="…" data-name="…" data-num="01" data-group="…">
+         <article class="deck-chapter" id="…" data-name="…" data-num="1" data-group="…">
            <div class="deck-slide"> … </div>   one or more per chapter
          </article>
        The cover chapter names the client in data-name and the project
