@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>[Client] — [Project] — Identity</title>
+<!-- TEMPLATE: Identity presentation, deck form. Lifted from Boulder
+     Flipside brand identity and Cameron Sparks identity. Placeholder
+     copy is in brackets.
+     Set the client's colors in :root below. They run on the cover, the
+     contents, the framework, and the callouts.
+     The order is overview, strategy recap, identity, applications. Every
+     design element carries one or two callouts, and each callout names a
+     block of the framework in the client's own words. Move the filled
+     block in a callout with x and y on rect.on. Columns run 0.5, 12.5,
+     24.5 and rows run 0.5, 9.5, 18.5.
+     An image goes in a .slide-img box as a plain <img>.
+     The parts are under Identity deck parts in parkside.css. -->
+<link rel="stylesheet" href="https://system.studioparkside.co/tokens.css">
+<link rel="stylesheet" href="https://system.studioparkside.co/parkside.css">
+<style>
+:root { --brand: #000000; --brand-type: #FFFFFF; }
+/* ---- Page-specific rules ---- */
+</style>
+<link rel="stylesheet" href="https://system.studioparkside.co/print.css">
+</head>
+<body>
+
+<!-- Studio Parkside logo, defined once and reused below -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sp-logo" viewBox="0 0 1499.4 151">
+    <g>
+      <path d="M150.6,23.6v19.5c0,.7-.6,1.2-1.2,1.2h-15.8v10.7h15.8c.7,0,1.2.6,1.2,1.2v66.6c0,19.2,8.2,26.1,31.5,26.1s17.3-.1,24.6-.4v-10.4h-10.3c-8.8,0-13.6-2.3-13.6-14.3l.2-67.6c0-.7.6-1.2,1.2-1.2h22.5v-10.7h-22.5c-.7,0-1.2-.6-1.2-1.2V11.7l-32.4,11.8Z"/>
+      <path d="M320.9,148.7V44.3h-32.4v53.1c0,24.5-8.1,39.1-21.6,39.1s-16.2-3-16.2-22.9V44.3h-32.4v65.5c0,26,13.4,41,36.8,41s26.6-6.5,32.7-18.2c.3-.5.8-.8,1.4-.6.6.1,1,.6,1,1.2v15.6h30.7Z"/>
+      <path d="M0,106.9c3.5,27.9,26.8,43.9,64.1,43.9s61.5-24.2,61.5-46.6-22.5-37-46.7-42.9l-18.3-4.4c-16.8-4-24.3-10.7-24.3-21.8s11.8-22.9,28.1-22.9,25.8,9.6,27,27.1h32.1C120.4,15.7,97.9,1.1,64.5,1.1S6.4,24.8,6.4,47.1s12.5,33.3,44.6,41.4l15.8,4c13.8,3.5,27.8,9.1,27.8,24.7s-12.2,22.5-30.4,22.5-30.2-11.6-31.4-32.8H0Z"/>
+      <path d="M575,151c34.4,0,58.4-22.6,58.4-55s-24.6-54.2-58.4-54.2-58.4,18.6-58.4,54.2,24,55,58.4,55ZM575,51.5c20.7,0,23.1,25.4,23.1,44.5s-2.6,45.4-23.1,45.4-23.1-25.9-23.1-45.4,2.6-44.5,23.1-44.5Z"/>
+      <rect x="468.5" width="33.6" height="26.5"/>
+      <rect x="469.1" y="44.3" width="32.4" height="104.4"/>
+      <path d="M414.3,56.1c0,.5-.4,1-.9,1.2-.5.2-1.1,0-1.4-.5-7-9.8-17.7-14.8-32-14.8-28.6,0-47.1,21.2-47.1,54s18.1,55,47.3,55,26.2-6.4,33.4-18.5c.3-.5.9-.7,1.4-.6.5.1.9.6.9,1.2v15.6h30.7V0h-32.4v56.1ZM390.6,136.9c-14.8,0-22.2-13.8-22.2-40.9s7.4-39.9,22-39.9,24.6,16.4,24.6,39.9-10.2,40.9-24.4,40.9Z"/>
+    </g>
+    <g>
+      <path d="M1170.7,84.4l-10.9-2.7c-13.4-3.4-20.7-6.8-20.7-15.3s7.5-14.9,19.1-14.9,17.2,6.7,18.2,19.3h28.9c-2.5-17.9-20.4-29-47.1-29s-46.2,13.9-46.2,33.8,9.5,25.4,32.9,30.9l10.7,2.5c16.4,3.9,23.4,9.1,23.4,17.4s-8.1,15.1-21.2,15.1-19.7-8.3-20.5-22.9h-29.5c2.6,20.9,20.3,32.4,50.1,32.4s49.2-10.8,49.2-35.1-13.9-26-36.2-31.6Z"/>
+      <path d="M955.2,92c0-15.8,6.5-23.5,19.9-23.5s9.9.5,15.8,1.3v-25.6c-2-.2-4.1-.3-5.9-.3-9.8,0-17,3.9-22.5,12.2-2.9,4.3-5.1,8.9-6.3,13.5-.2.6-.7,1-1.4.9-.6,0-1.1-.6-1.1-1.2v-25h-30.9v104.4h32.4v-56.7Z"/>
+      <path d="M876.8,131.7c.5.1.9.6.9,1.1l.8,15.8h29.4l-.4-8.5c-.3-6.6-.6-10.6-.6-13.3l.2-42.6c0-12.7-3.4-22.7-10.3-29.7-8.2-8.3-21.4-12.5-39-12.5-26.2,0-46.2,13.4-49.2,32.8h29.9c.9-15,7.7-23.3,19.2-23.3s18,7.8,18,24.6v6.1c0,.6-.4,1.1-1,1.2l-19.7,3.4c-37.2,6.4-50.4,15.6-50.4,34.9s19.5,29.2,36.1,29.2,27.4-6.4,34.6-18.5c.3-.5.8-.7,1.4-.6ZM853.8,136.1c-10.3,0-17-7-17-17.8s11.6-21.4,37.7-23.7c.3,0,.7,0,1,.3.3.2.4.6.4.9v9.4c0,21.2-11.4,30.9-22,30.9Z"/>
+      <path d="M1483.2,117c-4,13.3-14.8,21.2-29.1,21.2s-29.4-15.2-29.4-40.7.6-1.2,1.2-1.2h73.5v-3.2c0-30.1-22.4-51-54.4-51s-55,19-55,54.2,29.3,54.8,58.4,54.8,45.1-12.7,50.7-34h-16ZM1445,51.7c5,0,9.1,1.6,12.2,4.7,5.1,5.1,7.5,14.2,7.4,27.8,0,.7-.6,1.2-1.2,1.2h-37.4c-.3,0-.7-.1-.9-.4-.2-.2-.4-.6-.4-.9.4-21.6,7.3-32.5,20.4-32.5Z"/>
+      <path d="M736.8,4.2h-50.8v144.5h35.1v-55.5c0-.7.6-1.2,1.2-1.2h14.5c30.7,0,67.2-7.7,67.2-44.5s-22.6-43.3-67.2-43.3ZM735.2,80.2h-12.8c-.7,0-1.2-.6-1.2-1.2V17.2c0-.7.6-1.2,1.2-1.2h12.8c20.1,0,31.7,11.6,31.7,31.7s-11.3,32.5-31.7,32.5Z"/>
+      <rect x="1219.3" y="44.3" width="32.4" height="104.4"/>
+      <path d="M1377.9,148.7V0h-32.4v56.1c0,.5-.4,1-.9,1.2-.5.2-1.1,0-1.4-.5-7-9.8-17.7-14.8-32-14.8-28.6,0-47.1,21.2-47.1,54s18.1,55,47.3,55,26.2-6.4,33.4-18.5c.3-.5.9-.7,1.4-.6.5.1.9.6.9,1.2v15.6h30.7ZM1321.8,136.9c-14.8,0-22.2-13.8-22.2-40.9s7.4-39.9,22-39.9,24.6,16.4,24.6,39.9-10.2,40.9-24.4,40.9Z"/>
+      <path d="M999.9,0v148.7h32.4v-38c0-.3.1-.7.4-.9l13.9-13c.3-.3.7-.4,1.1-.3.4,0,.7.3.9.7l24.7,51.6h35.7l-36.3-75.3c-.2-.5-.1-1.1.3-1.5l29.4-27.7h-18.2l-49.6,47.3c-.4.3-.9.4-1.4.2-.5-.2-.8-.6-.8-1.1V0h-32.4Z"/>
+      <rect x="1218.6" width="33.6" height="26.5"/>
+    </g>
+  </symbol>
+  <!-- The framework in small. A callout fills one block on top of it. -->
+  <symbol id="fw-grid" viewBox="0 0 34 25"><rect x="0.5" y="0.5" width="9" height="6"/><rect x="0.5" y="9.5" width="9" height="6"/><rect x="0.5" y="18.5" width="9" height="6"/><rect x="12.5" y="0.5" width="9" height="6"/><rect x="12.5" y="9.5" width="9" height="6"/><rect x="12.5" y="18.5" width="9" height="6"/><rect x="24.5" y="0.5" width="9" height="6"/><rect x="24.5" y="9.5" width="9" height="6"/><rect x="24.5" y="18.5" width="9" height="6"/></symbol>
+</svg>
+
+<main>
+<div class="stack">
+
+  <section class="deck flat full even" data-deck aria-label="Identity">
+    <div class="deck-stage">
+      <nav class="deck-index" aria-label="Sections"></nav>
+      <div class="deck-frame">
+      <article class="deck-chapter" id="cover" data-name="[Client]" data-project="[Project]<br>Identity" data-num="" aria-label="[Client], [Project], Identity">
+        <div class="deck-slide slide-cover slide-client">
+          <svg class="slide-logo" role="img" aria-label="Studio Parkside"><use href="#sp-logo"/></svg>
+          <h1 class="slide-title">[Client]<br><span class="h1-project">[Project]<br>Identity</span></h1>
+        </div>
+        <div class="deck-slide slide-dark slide-client">
+          <nav class="slide-toc-list" aria-label="Contents">
+            <a href="#overview"><span class="n">1</span><span>Overview</span></a>
+            <a href="#strategy"><span class="n">2</span><span>Strategy</span></a>
+            <a href="#identity"><span class="n">3</span><span>Identity</span></a>
+            <a href="#applications"><span class="n">4</span><span>Applications</span></a>
+            <a href="#guidelines"><span class="n">5</span><span>Brand Guidelines</span></a>
+            <a href="#sequence"><span class="n">6</span><span>Project Sequence</span></a>
+          </nav>
+        </div>
+      </article>
+
+      <!-- 1 Overview. The logo and the brand in use, with no labels or copy -->
+      <article class="deck-chapter" id="overview" data-name="Overview" data-num="1" aria-label="1 Overview">
+        <div class="deck-slide slide-client">
+          <span class="slide-slot">[Logo]</span><!-- <img class="slide-wordmark" src="logo.svg" alt="[Client]"> -->
+        </div>
+        <div class="deck-slide slide-bleed">
+          <div class="slide-bento">
+            <div class="wide"><span class="slide-slot">[Hero mockup]</span></div>
+            <div><span class="slide-slot">[Brand mark]</span></div>
+            <div class="tall"><span class="slide-slot">[Story]</span></div>
+            <div><span class="slide-slot">[Color]</span></div>
+            <div><span class="slide-slot">[Post]</span></div>
+            <div><span class="slide-slot">[Type]</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 Strategy. A recap in the client’s own words from the Brand Program document -->
+      <article class="deck-chapter" id="strategy" data-name="Strategy" data-num="2" aria-label="2 Strategy">
+        <div class="deck-slide">
+          <div class="slide-head"><span class="slide-num">2</span> Strategy <span class="slide-head-sub">Opportunity</span></div>
+          <div class="slide-shift">
+            <div class="shift-col"><p class="fw-name">Company</p><div class="shift-from">[Where the business is.]</div><svg class="shift-arrow" viewBox="0 0 12 16" fill="none" aria-hidden="true"><path d="M6 1v13M1 9.5l5 5 5-5" stroke="currentColor" stroke-width="1.4"/></svg><div class="shift-to">[Where it’s going.]</div></div>
+            <div class="shift-col"><p class="fw-name">Consumers</p><div class="shift-from">[Who buys, and what they miss.]</div><svg class="shift-arrow" viewBox="0 0 12 16" fill="none" aria-hidden="true"><path d="M6 1v13M1 9.5l5 5 5-5" stroke="currentColor" stroke-width="1.4"/></svg><div class="shift-to">[Who they become.]</div></div>
+            <div class="shift-col"><p class="fw-name">Category</p><div class="shift-from">[How the brand blends in.]</div><svg class="shift-arrow" viewBox="0 0 12 16" fill="none" aria-hidden="true"><path d="M6 1v13M1 9.5l5 5 5-5" stroke="currentColor" stroke-width="1.4"/></svg><div class="shift-to">[What sets it apart.]</div></div>
+            <div class="shift-col"><p class="fw-name">Culture</p><div class="shift-from">[What the category values now.]</div><svg class="shift-arrow" viewBox="0 0 12 16" fill="none" aria-hidden="true"><path d="M6 1v13M1 9.5l5 5 5-5" stroke="currentColor" stroke-width="1.4"/></svg><div class="shift-to">[What the brand stands for.]</div></div>
+          </div>
+        </div>
+        <div class="deck-slide">
+          <div class="slide-head"><span class="slide-num">2</span> Strategy <span class="slide-head-sub">Brand framework</span></div>
+          <div class="slide-framework">
+            <section class="fw-col">
+              <header><h3>Position</h3><p>Where the brand sits in the world</p></header>
+              <div class="fw-cell"><p class="fw-name">Idea</p><p class="fw-short">[The idea in a few words]</p><p class="fw-line">[The simple intention that drives the business.]</p></div>
+              <div class="fw-cell"><p class="fw-name">Audience</p><p class="fw-short">[Who it is for]</p><p class="fw-line">[The people and attitudes the brand connects with first.]</p></div>
+              <div class="fw-cell"><p class="fw-name">Archetype</p><p class="fw-short">[The archetype]</p><p class="fw-line">[The cultural symbol people already understand.]</p></div>
+            </section>
+            <section class="fw-col">
+              <header><h3>Story</h3><p>Why the brand matters</p></header>
+              <div class="fw-cell"><p class="fw-name">Vision</p><p class="fw-short">[The vision in a few words]</p><p class="fw-line">[The result of the client’s successful efforts.]</p></div>
+              <div class="fw-cell"><p class="fw-name">Promise</p><p class="fw-short">[The promise in a few words]</p><p class="fw-line">[The commitment to a unique experience.]</p></div>
+              <div class="fw-cell"><p class="fw-name">Belief</p><p class="fw-short">[The belief in a few words]</p><p class="fw-line">[The inspiring truth behind the brand.]</p></div>
+            </section>
+            <section class="fw-col">
+              <header><h3>Platform</h3><p>How the brand shows up</p></header>
+              <div class="fw-cell"><p class="fw-name">Values</p><div class="fw-list"><p class="fw-short">[Value]</p><p class="fw-short">[Value]</p><p class="fw-short">[Value]</p><p class="fw-short">[Value]</p></div></div>
+              <div class="fw-cell"><p class="fw-name">Actions</p><div class="fw-list three"><p class="fw-short">Functional</p><p class="fw-short">Experiential</p><p class="fw-short">Emotional</p></div><p class="fw-line">[Efforts that benefit the audience.]</p></div>
+              <div class="fw-cell"><p class="fw-name">Personality</p><div class="fw-list"><p class="fw-short">[Trait]<span>not [trait]</span></p><p class="fw-short">[Trait]<span>not [trait]</span></p><p class="fw-short">[Trait]<span>not [trait]</span></p><p class="fw-short">[Trait]<span>not [trait]</span></p></div></div>
+            </section>
+          </div>
+        </div>
+        <div class="deck-slide slide-client">
+          <div class="slide-head"><span class="slide-num">2</span> Strategy <span class="slide-head-sub">Brand character</span></div>
+          <div class="slide-statements"><p><strong>[Word]</strong> [what it means]</p><p><strong>[Word]</strong> [what it means]</p><p><strong>[Word]</strong> [what it means]</p></div>
+        </div>
+      </article>
+
+      <!-- 3 Identity. Each element says what it communicates, then names the framework blocks it comes from. The last slide collects them. Swap the blocks to match the client -->
+      <article class="deck-chapter" id="identity" data-name="Identity" data-num="3" aria-label="3 Identity">
+        <div class="deck-slide slide-client slide-dark">
+          <div class="slide-head"><span class="slide-num">3</span> Identity <span class="slide-head-sub">Concept</span></div>
+          <div class="slide-lede long"><p><strong>[The strategic idea behind the identity.]</strong></p><p>[How the idea becomes the look.]</p></div>
+        </div>
+        <div class="deck-slide slide-split slide-tied">
+          <div class="slide-head"><span class="slide-num">3</span> Identity <span class="slide-head-sub">Brand mark</span></div>
+          <p class="slide-body">[What the mark communicates.]</p>
+          <div class="slide-ties">
+            <div class="tie"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="24.5" y="0.5" width="9" height="6"/></svg><div><p class="tie-lab"><span>Values</span> [Short name]</p><p class="tie-line">[The client’s words from the framework.]</p></div></div>
+            <div class="tie"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="24.5" y="18.5" width="9" height="6"/></svg><div><p class="tie-lab"><span>Personality</span> [Short name]</p><p class="tie-line">[The client’s words from the framework.]</p></div></div>
+          </div>
+          <div class="slide-img slide-img-lead logo-box"><span class="slide-slot">[Brand mark]</span></div>
+        </div>
+        <div class="deck-slide slide-split slide-tied">
+          <div class="slide-head"><span class="slide-num">3</span> Identity <span class="slide-head-sub">Wordmark</span></div>
+          <p class="slide-body">[What the lettering communicates.]</p>
+          <div class="slide-ties">
+            <div class="tie"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="0.5" y="18.5" width="9" height="6"/></svg><div><p class="tie-lab"><span>Archetype</span> [Short name]</p><p class="tie-line">[The client’s words from the framework.]</p></div></div>
+            <div class="tie"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="24.5" y="0.5" width="9" height="6"/></svg><div><p class="tie-lab"><span>Values</span> [Short name]</p><p class="tie-line">[The client’s words from the framework.]</p></div></div>
+          </div>
+          <div class="slide-img slide-img-lead logo-box"><span class="slide-slot">[Wordmark]</span></div>
+        </div>
+        <div class="deck-slide slide-split slide-tied">
+          <div class="slide-head"><span class="slide-num">3</span> Identity <span class="slide-head-sub">Typography</span></div>
+          <p class="slide-body">[What the type communicates and where each face is used.]</p>
+          <div class="slide-ties">
+            <div class="tie"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="24.5" y="18.5" width="9" height="6"/></svg><div><p class="tie-lab"><span>Personality</span> [Short name]</p><p class="tie-line">[The client’s words from the framework.]</p></div></div>
+            <div class="tie"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="12.5" y="9.5" width="9" height="6"/></svg><div><p class="tie-lab"><span>Promise</span> [Short name]</p><p class="tie-line">[The client’s words from the framework.]</p></div></div>
+          </div>
+          <div class="slide-img slide-img-lead logo-box type-pair"><span>Aa</span><span>Aa</span></div>
+        </div>
+        <div class="deck-slide slide-split slide-tied">
+          <div class="slide-head"><span class="slide-num">3</span> Identity <span class="slide-head-sub">Color</span></div>
+          <p class="slide-body">[What the palette communicates and which color leads.]</p>
+          <div class="slide-ties">
+            <div class="tie"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="24.5" y="0.5" width="9" height="6"/></svg><div><p class="tie-lab"><span>Values</span> [Short name]</p><p class="tie-line">[The client’s words from the framework.]</p></div></div>
+            <div class="tie"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="24.5" y="18.5" width="9" height="6"/></svg><div><p class="tie-lab"><span>Personality</span> [Short name]</p><p class="tie-line">[The client’s words from the framework.]</p></div></div>
+          </div>
+          <div class="slide-img slide-img-lead"><span class="slide-slot">[Palette]</span></div>
+        </div>
+        <div class="deck-slide slide-split slide-tied">
+          <div class="slide-head"><span class="slide-num">3</span> Identity <span class="slide-head-sub">Photography</span></div>
+          <p class="slide-body">[What the photos show and how they feel.]</p>
+          <div class="slide-ties">
+            <div class="tie"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="0.5" y="9.5" width="9" height="6"/></svg><div><p class="tie-lab"><span>Audience</span> [Short name]</p><p class="tie-line">[The client’s words from the framework.]</p></div></div>
+            <div class="tie"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="24.5" y="18.5" width="9" height="6"/></svg><div><p class="tie-lab"><span>Personality</span> [Short name]</p><p class="tie-line">[The client’s words from the framework.]</p></div></div>
+          </div>
+          <div class="slide-img slide-img-lead"><span class="slide-slot">[Photo]</span></div>
+        </div>
+        <div class="deck-slide">
+          <div class="slide-head"><span class="slide-num">3</span> Identity <span class="slide-head-sub">Language</span></div>
+          <div class="slide-rows slide-lines">
+            <div class="slide-row"><div class="slide-row-lab"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="0.5" y="0.5" width="9" height="6"/></svg>Idea</div><p>[Headline from the idea.]</p></div>
+            <div class="slide-row"><div class="slide-row-lab"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="12.5" y="0.5" width="9" height="6"/></svg>Vision</div><p>[Headline from the vision.]</p></div>
+            <div class="slide-row"><div class="slide-row-lab"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="12.5" y="18.5" width="9" height="6"/></svg>Belief</div><p>[Headline from the belief.]</p></div>
+            <div class="slide-row"><div class="slide-row-lab"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="24.5" y="9.5" width="9" height="6"/></svg>Actions</div><p>[Headline from the actions.]</p></div>
+          </div>
+        </div>
+        <div class="deck-slide">
+          <div class="slide-head"><span class="slide-num">3</span> Identity <span class="slide-head-sub">Strategy in the design</span></div>
+          <div class="slide-framework">
+            <section class="fw-col">
+              <header><h3>Position</h3></header>
+              <div class="fw-cell"><p class="fw-name">Idea</p><p class="fw-short used">Language</p></div>
+              <div class="fw-cell"><p class="fw-name">Audience</p><p class="fw-short used">Photography</p></div>
+              <div class="fw-cell"><p class="fw-name">Archetype</p><p class="fw-short used">Wordmark</p></div>
+            </section>
+            <section class="fw-col">
+              <header><h3>Story</h3></header>
+              <div class="fw-cell"><p class="fw-name">Vision</p><p class="fw-short used">Language, Instagram stories</p></div>
+              <div class="fw-cell"><p class="fw-name">Promise</p><p class="fw-short used">Typography</p></div>
+              <div class="fw-cell"><p class="fw-name">Belief</p><p class="fw-short used">Language</p></div>
+            </section>
+            <section class="fw-col">
+              <header><h3>Platform</h3></header>
+              <div class="fw-cell"><p class="fw-name">Values</p><p class="fw-short used">Brand mark, wordmark, color</p></div>
+              <div class="fw-cell"><p class="fw-name">Actions</p><p class="fw-short used">Language, Instagram posts</p></div>
+              <div class="fw-cell"><p class="fw-name">Personality</p><p class="fw-short used">Brand mark, typography, color, photography</p></div>
+            </section>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 Applications. Every piece names one block. Posts are grouped by the action they support -->
+      <article class="deck-chapter" id="applications" data-name="Applications" data-num="4" aria-label="4 Applications">
+        <div class="deck-slide slide-aside">
+          <div class="slide-head"><span class="slide-num">4</span> Applications <span class="slide-head-sub">Instagram posts</span></div>
+          <div class="slide-ties">
+            <div class="tie"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="24.5" y="9.5" width="9" height="6"/></svg><div><p class="tie-lab"><span>Actions</span> [Short name]</p><p class="tie-line">[The client’s words from the framework.]</p></div></div>
+          </div>
+          <div class="slide-visuals posts">
+            <div class="slide-visual"><div class="ig-post"><div class="ig-head"><i class="ig-avatar"></i><b>[handle]</b></div><div class="slide-img"></div><div class="ig-actions"></div></div></div>
+            <div class="slide-visual"><div class="ig-post"><div class="ig-head"><i class="ig-avatar"></i><b>[handle]</b></div><div class="slide-img"></div><div class="ig-actions"></div></div></div>
+            <div class="slide-visual"><div class="ig-post"><div class="ig-head"><i class="ig-avatar"></i><b>[handle]</b></div><div class="slide-img"></div><div class="ig-actions"></div></div></div>
+          </div>
+        </div>
+        <div class="deck-slide slide-aside">
+          <div class="slide-head"><span class="slide-num">4</span> Applications <span class="slide-head-sub">Instagram stories</span></div>
+          <div class="slide-ties">
+            <div class="tie"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="12.5" y="0.5" width="9" height="6"/></svg><div><p class="tie-lab"><span>Vision</span> [Short name]</p><p class="tie-line">[The client’s words from the framework.]</p></div></div>
+          </div>
+          <div class="slide-visuals stories">
+            <div class="slide-visual"><div class="ig-story"><div class="slide-img"></div><div class="ig-head"><i class="ig-avatar"></i><b>[handle]</b><span>2h</span></div></div></div>
+            <div class="slide-visual"><div class="ig-story"><div class="slide-img"></div><div class="ig-head"><i class="ig-avatar"></i><b>[handle]</b><span>2h</span></div></div></div>
+            <div class="slide-visual"><div class="ig-story"><div class="slide-img"></div><div class="ig-head"><i class="ig-avatar"></i><b>[handle]</b><span>2h</span></div></div></div>
+          </div>
+        </div>
+        <div class="deck-slide slide-split slide-tied">
+          <div class="slide-head"><span class="slide-num">4</span> Applications <span class="slide-head-sub">[Mockup]</span></div>
+          <p class="slide-body">[What the piece does for the brand.]</p>
+          <div class="slide-ties">
+            <div class="tie"><svg class="fw-key" viewBox="0 0 34 25" aria-hidden="true"><use href="#fw-grid"/><rect class="on" x="0.5" y="18.5" width="9" height="6"/></svg><div><p class="tie-lab"><span>Archetype</span> [Short name]</p><p class="tie-line">[The client’s words from the framework.]</p></div></div>
+          </div>
+          <div class="slide-img slide-img-lead"><span class="slide-slot">[Mockup]</span></div>
+        </div>
+        <div class="deck-slide slide-cover bare">
+          <span class="slide-slot">[Closing image]</span><!-- Closing image, full bleed, unlabeled: <img class="slide-media" src="mockup.jpg" alt=""> -->
+        </div>
+      </article>
+
+      <!-- 5 Brand Guidelines. Links to the finished files -->
+      <article class="deck-chapter" id="guidelines" data-name="Brand Guidelines" data-num="5" aria-label="5 Brand Guidelines">
+        <div class="deck-slide slide-dark">
+          <div class="slide-head"><span class="slide-num">5</span> Brand Guidelines</div>
+          <p class="slide-lede">[What the guidelines cover.]</p>
+          <div class="slide-rows even">
+            <div class="slide-row"><div class="slide-row-lab">Guidelines</div><p><a class="slide-link" href="#">Open the brand guidelines</a></p></div>
+            <div class="slide-row"><div class="slide-row-lab">Files</div><p><a class="slide-link" href="#">Download the brand files</a></p></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 Project Sequence. Where the project is -->
+      <article class="deck-chapter" id="sequence" data-name="Project Sequence" data-num="6" aria-label="6 Project Sequence">
+        <div class="deck-slide">
+          <div class="slide-head"><span class="slide-num">6</span> Project Sequence</div>
+          <div class="slide-rows">
+            <div class="slide-row slide-seq"><div class="slide-row-lab">1 [Step]</div><p>[One line.]</p><span class="pill done">Completed</span></div>
+            <div class="slide-row slide-seq"><div class="slide-row-lab">2 [Step]</div><p>[One line.]</p><span class="pill done">Completed</span></div>
+            <div class="slide-row slide-seq"><div class="slide-row-lab">3 [Step]</div><p>[One line.]</p><span class="pill done">Completed</span></div>
+            <div class="slide-row slide-seq"><div class="slide-row-lab">4 [Step]</div><p>[One line.]</p><span class="pill done">Completed</span></div>
+          </div>
+        </div>
+      </article>
+      </div>
+    </div>
+    <div class="deck-track"></div>
+  </section>
+
+  <footer class="botbar">
+    <svg class="logo" role="img" aria-label="Studio Parkside"><use href="#sp-logo"/></svg>
+    <div class="pill-group"><span class="pill light">Shared [date]</span><span class="pill light">Identity</span><span class="pill filled">[Client]</span></div>
+  </footer>
+
+</div>
+</main>
+<script src="https://system.studioparkside.co/deck.js"></script>
+</body>
+</html>
