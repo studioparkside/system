@@ -366,11 +366,13 @@ details.block summary:hover .tog{color:var(--ink)}
 .cscap{padding:15px 22px 19px;font-size:var(--t-caption);line-height:1.45;color:#5B5D5F}
 .cscap strong{color:#000;font-weight:650}
 
-/* --- Specimen. Sits on the ground being proposed for the client's page,
-       set by the page with an inline background. --- */
+/* --- Specimen. A typeface on white with an outline. Pair it with
+       .on-black to show it reversed. --- */
 .specimen{border:1px solid var(--outline);border-radius:var(--radius-md);padding:36px 34px 38px;margin:26px 0;background:var(--panel)}
 .specimen .spname{font-size:17px;font-weight:650;letter-spacing:-.008em}
 .specimen .spmeta{font-size:15.5px;color:var(--ink-soft);margin-top:3px}
+.specimen.on-black{background:var(--neutral-black);border-color:var(--neutral-black);color:#FFF}
+.specimen.on-black .spmeta{color:#9A9A9A}
 .specimen .aa{font-size:clamp(64px,9vw,120px);line-height:1;letter-spacing:-.03em;margin-top:28px}
 /* A specimen runs as a column with the Aa at its foot, so two side by
    side line up their Aa even when one description wraps longer. */
