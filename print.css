@@ -62,9 +62,10 @@
   .slide-dark .slide-head-sub::before { color: var(--muted); }
   .deck-slide.slide-client { background: var(--neutral-white); color: var(--neutral-black); border-color: var(--neutral-black); }
   .slide-client .slide-statements strong { color: var(--neutral-black); }
-  .shift-from, .shift-to { border: 1pt solid var(--hairline); break-inside: avoid; }
-  .shift-to { background: var(--neutral-white); color: var(--neutral-black); border-color: var(--neutral-black); }
-  .fw-cell, .tie { break-inside: avoid; }
+  .fw-cell, .idea, .kit-row, .kit-logo { break-inside: avoid; }
+  .end-cols > * { border-top-color: var(--hairline); }
+  .end-cols h2 span { color: var(--ink-muted); }
+  .slide-end .slide-logo { fill: var(--neutral-black); }
   .slide-cover .slide-logo { fill: var(--neutral-black); }
   .slide-cover .h1-project, .slide-cover .h1-sub { color: var(--ink-muted); }
   @page{margin:14mm}
