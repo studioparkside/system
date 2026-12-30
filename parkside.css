@@ -771,6 +771,9 @@ body:not(:has(.siteheader)) .deck-chapter { scroll-margin-top: 12px; }
     --stage-top: calc(var(--header-h) + 12px);
     align-self: center;
     width: min(calc(100vw - 24px - var(--deck-sbw, 0px)), 1640px);
+    /* The next slide waits 28px to the right, unseen. Clipped here so it
+       never makes the page scroll sideways. */
+    overflow-x: clip;
   }
   /* A deck with no header. The footer alone frames the slides, so the
      stage starts at the top of the window. */
